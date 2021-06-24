@@ -66,7 +66,7 @@ const ua = navigator.userAgent;
 ![](https://gitlab.com/ykiku/free/uploads/501df170b37abc8d9038716f7efecb71/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2020-12-24_5.04.22.png)
   
 - **navigator.userAgentData.getHighEntropyValues**: `navigator.userAgentData.getHighEntropyValues()`(Promise)
-  - リクエストヘッダでの取得時のAccept-CHでオプトインすることで追加取得できるフィールドに相当
+  - リクエストヘッダで取得時にAccept-CHでオプトインすることで追加取得できるフィールドに相当
   - Promise(非同期)を介す。おそらく、ユーザー側に許諾を求めたり等の処理を挟むことを想定している気がします。
 
 ![](https://gitlab.com/ykiku/free/uploads/430f97b7a03dd69b6db7b354cb096c29/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88_2020-12-24_5.05.53.png)
